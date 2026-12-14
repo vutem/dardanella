@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dardanella | Proposta independente de site</title>
+  <meta name="description" content="Demonstração independente de uma proposta de site para a Pizzaria Dardanella. Sem vínculo oficial e sem envio de pedidos.">
+  <meta name="theme-color" content="#170f0c">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="preload" href="assets/fonts/anton400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="cardapio.js" defer></script>
+  <script src="pedido.js" defer></script>
+  <script src="app.js" defer></script>
+<style>
+.demo-notice{display:flex;justify-content:center;align-items:center;text-align:center;flex-wrap:wrap;gap:1px 14px;min-height:31px;font-size:.87rem;background:#ffcb57;color:#2b160b;font-weight:600;padding:4px 8px}
+.demo-notice a{font-weight:800;text-decoration:underline;text-underline-offset:2px}
+html{scroll-padding-top:108px}
+.cover{margin-top:31px}
+.hero-photo img{height:calc(100% - 97px)}
+.preview-text{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border:1px solid var(--edge);padding:15px;border-radius:12px;margin-top:15px}
+@media(max-width:640px){.hero-photo img{height:55%}.demo-notice{font-size:.795rem;gap:1px 7px}}
+@media(max-width:370px){.demo-notice a{display:none}}
+</style></head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" width="0" height="0">
+    <symbol id="bag" viewBox="0 0 24 24"><path d="M4.2 7.8h15.6L21 20a1.7 1.7 0 0 1-1.7 1.7H4.7A1.7 1.7 0 0 1 3 20L4.2 7.8Z"/><path d="M8.3 10V6a3.7 3.7 0 0 1 7.4 0v4"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.8-8 12-8 12s-8-6.2-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.75"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M6 2.8H3.8c-1 0-1.7.7-1.7 1.7 0 9 8.3 17.3 17.3 17.3.9 0 1.7-.7 1.7-1.7v-3.4c0-.7-.4-1.4-1.1-1.6L16.4 14c-.6-.2-1.2 0-1.6.4l-1.7 1.7c-2.1-1.1-4.2-3.2-5.4-5.4L9.4 9c.4-.4.6-1 .4-1.6L8.6 4c-.2-.8-1.1-1.2-2.6-1.2Z"/></symbol>
+    <symbol id="whatsapp" viewBox="0 0 24 24"><path d="M21.9 11.8A9.9 9.9 0 0 1 7.3 20.6L2 22l1.4-5.2a9.85 9.85 0 1 1 18.5-5Z"/><path fill="currentColor" stroke="none" d="M8.2 6.5c.25 0 .65 0 .85.54l1.04 2.47c.2.47-.13.9-.68 1.53-.23.24-.21.43-.03.72.93 1.52 2 2.38 3.74 3.09.32.12.47.08.68-.18l1.1-1.37c.2-.26.38-.3.72-.16l2.36 1.14c.38.2.44.38.39.76-.24 2.1-2.06 2.75-3.4 2.53-2.24-.36-4.7-1.59-6.6-3.69-1.6-1.79-2.53-3.42-2.27-5.08.14-.81.53-1.45 1.06-1.99.3-.29.63-.32 1.04-.31Z"/></symbol>
+    <symbol id="cutlery" viewBox="0 0 24 24"><path d="M3.5 2v5.2a3.5 3.5 0 0 0 7 0V2M7 2v20m13 0V2c-4 2-5 6.3-5 11h5"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5.5 5.5"/></symbol>
+    <symbol id="pizza" viewBox="0 0 24 24"><path d="M2 22 7.2 3a1.6 1.6 0 0 1 1.9-1 17.4 17.4 0 0 1 13 13 1.6 1.6 0 0 1-1 1.9L2 22Z"/><path d="M6.7 5.2a14.7 14.7 0 0 1 12.1 12.1"/><circle cx="10.8" cy="11.1" r="1.6"/><path d="M7.8 16.5h.1m6.3-1h.1"/></symbol>
+    <symbol id="sweet" viewBox="0 0 24 24"><path d="M3 12h18v8H3zm0 0L15.5 5A9.3 9.3 0 0 1 21 12M3 16q2.2-2 4.5 0T12 16t4.5 0 4.5 0"/><circle cx="12.5" cy="5" r="2.4"/><path d="m13.5 3 1.9-2"/></symbol>
+    <symbol id="calzone" viewBox="0 0 24 24"><path d="M2 16.3A10 10 0 0 1 22 16.3Q22 19 20 19H4Q2 19 2 16.3ZM2.5 15.5h19M8 7.2l1 3.2m3-4 1 3.2m3-2.4 1 3.2"/></symbol>
+    <symbol id="burger" viewBox="0 0 24 24"><path d="M3 10c0-8.8 18-8.8 18 0Zm0 6h18v1.5A3.5 3.5 0 0 1 17.5 21h-11A3.5 3.5 0 0 1 3 17.5Zm-1-3q2.5-2 5 0t5 0 5 0 5 0M8 7h.1m3.9-.9h.1M16 7h.1"/></symbol>
+    <symbol id="fries" viewBox="0 0 24 24"><path d="M4 10q8 4 16 0l-2 11H6Zm1 .3L3 5l3-1 2 7m0-2V2h3v9m1 .5.5-7.5h3L15 11m1-1 2-7 3 1-2 6.5M12 15v3"/></symbol>
+    <symbol id="dish" viewBox="0 0 24 24"><path d="M3 16a9 9 0 1 1 18 0M1.5 16h21M3 19h18M12 7V4m-2 0h4m-7 9q1-2 3-2.6"/></symbol>
+    <symbol id="drink" viewBox="0 0 24 24"><path d="M4 7h15l-2 15H6Zm-.6 0h16.3M12 7l2.2-5H20M5 12.5q3-1.5 6.5 0t6.5 0"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="bars" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+    <symbol id="rays" viewBox="0 0 40 42"><path d="M1 17C5 2 9-1 11 1s0 6-10 16ZM7 23Q28-1 31 6q2 3-24 17Zm5 7q28-10 27-3 0 4-27 3Z" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+  <a class="skip" href="#cardapio">Ir ao cardápio</a>
+  <header id="header">
+    <div class="demo-notice">Demonstração independente · Sem pedidos reais <a href="https://www.dardanella.com.br/inicio" rel="noopener" target="_blank">Site oficial</a></div>
+    <div class="wrap navbar">
+      <a class="brand" href="#inicio" aria-label="Dardanella, início"><img width="206" height="154" src="assets/logo.png" alt="Dardanella"></a>
+      <nav id="nav" aria-label="Navegação principal">
+        <a href="#inicio" aria-current="location">Início</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#historia">Nossa história</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="btn red online" href="#cardapio"><svg><use href="#bag"/></svg>Simular pedido</a>
+      <button id="toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><svg><use href="#bars"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section id="inicio" aria-label="Dardanella Pizzaria">
+      <div class="hero-photo"><img src="assets/capa.webp" fetchpriority="high" alt="Imagem ilustrativa de pizza de mozarela, tomate e manjericão com uma fatia levantada"></div>
+      <div class="wrap cover">
+        <div class="intro">
+          <div class="location"><svg><use href="#pin"/></svg>Paraguaçu Paulista, SP</div>
+          <h1>A melhor pizza<br><em>do interior!</em></h1>
+          <p>Qualidade e tradição desde 1988.</p>
+          <div class="actions">
+            <a href="#cardapio" class="btn gold"><svg><use href="#cutlery"/></svg>Ver cardápio</a>
+            <a class="btn outline" href="#contato"><svg><use href="#phone"/></svg>Contato</a>
+          </div>
+        </div>
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 160 160">
+            <defs>
+              <path id="top-arc" d="M20 80a60 60 0 0 1 120 0"/>
+              <path id="bottom-arc" d="M9 80a71 71 0 0 0 142 0"/>
+            </defs>
+            <g fill="none" stroke="currentColor"><circle cx="80" cy="80" r="77" stroke-width="2.4"/><circle cx="80" cy="80" r="73"/><circle cx="80" cy="80" r="51" stroke-width="1.5"/></g>
+            <g text-anchor="middle" fill="currentColor"><text><textPath href="#top-arc" startOffset="50%">DARDANELLA</textPath></text><text><textPath href="#bottom-arc" startOffset="50%">PIZZARIA</textPath></text></g>
+            <path d="m18 72 2 5 6 .8-4.4 4 1.2 5.5L18 84l-5 3.3 1.5-5.5-4.5-4 6-.8zm124 0 2 5 6 .8-4.4 4 1.2 5.5L142 84l-5 3.3 1.5-5.5-4.5-4 6-.8z" fill="currentColor"/>
+            <g transform="rotate(-12 80 80)" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="3">
+              <path d="M49 107h62M44 102h72v-6H44zM47 96a33 30 0 0 1 66 0M56 96a24 22 0 0 1 48 0M80 66v8M62 71l5 6m31-6-5 6M51 82l8 4m50-4-8 4"/>
+              <path d="M72 63c-8-6 5-8-2-15m12 13c-9-7 5-10-1-18m11 20c-8-6 6-9 0-15"/>
+              <path d="M66 96q1-8 6-11-.7 6 3 5 4-10 9-11-1 8 4 10 2-1 3-4 3 5 3 11"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+    <section id="cardapio" class="wrap" aria-labelledby="menu-title">
+      <div class="menu-title">
+        <h2 id="menu-title">Nosso cardápio<svg class="rays"><use href="#rays"/></svg></h2>
+        <label class="search">
+          <svg><use href="#search"/></svg>
+          <input type="search" id="query" placeholder="Buscar no cardápio" aria-label="Buscar por produto ou ingrediente" autocomplete="off">
+        </label>
+      </div>
+      <div id="categories" class="categories" role="group" aria-label="Categorias"></div>
+      <div id="subgroups" role="group" aria-label="Subcategorias" hidden></div>
+      <div role="status" id="results" class="sr"></div>
+      <div id="grid"></div>
+      <div class="more-row"><button type="button" class="btn border" id="more" hidden></button></div>
+      <noscript><a href="https://www.dardanella.com.br/cardapio">Consultar o cardápio no site oficial</a></noscript>
+    </section>
+    <section id="historia">
+      <div class="wrap story">
+        <figure><img width="590" height="400" loading="lazy" src="assets/nossa-historia.jpg" alt="Salão da Dardanella em Paraguaçu Paulista, com teto em madeira e iluminação acolhedora"></figure>
+        <div>
+          <span class="signature">Desde 1988</span>
+          <h2>Nossa história</h2>
+          <p>A ideia da Dardanella nasceu durante umas férias no Rio de Janeiro. Em Paraguaçu Paulista, a Casa Damasco, fundada por nosso avô Salmen Zahuy, havia fechado as portas depois de mais de 60 anos.</p>
+          <p>Para manter o prédio na família, decidimos comprá-lo e abrir uma pizzaria. Assim nasceu a Dardanella, em 6 de outubro de 1988.</p>
+          <p>Desde então, nossa equipe e cada pessoa que se senta à mesa fazem parte dessa história.</p>
+          <p class="sign">Neuzeli e Lourimar</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contato">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="identity">
+          <a href="#inicio"><img src="assets/logo-footer.png" width="82" height="80" alt="Dardanella"></a>
+          <img class="wordmark" src="assets/brand-white.svg" width="150" height="17" alt="">
+        </div>
+        <div><h3>Onde estamos</h3>
+          <address>R. Doze de Março, 174 – Centro<br>Paraguaçu Paulista – SP<br>CEP 19700-000</address>
+          <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Dardanella%20Pizzaria%2C%20Rua%20Doze%20de%20Mar%C3%A7o%20174%20Paragua%C3%A7u%20Paulista%20SP" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Ver no mapa</a>
+        </div>
+        <div><h3>Contato</h3>
+          <a href="tel:+551833615757"><svg><use href="#phone"/></svg>(18) 3361-5757</a>
+          <a href="tel:+551833616515"><svg><use href="#phone"/></svg>(18) 3361-6515</a>
+          <a href="https://www.dardanella.com.br/contato" target="_blank" rel="noopener"><svg><use href="#whatsapp"/></svg>(18) 99646-5757</a>
+          <a href="mailto:dardanellapizza@gmail.com">dardanellapizza@gmail.com</a>
+        </div>
+        <div><h3>Dardanella</h3>
+          <a href="https://www.dardanella.com.br/inicio" target="_blank" rel="noopener">Site oficial</a>
+          <a href="https://www.dardanella.com.br/sac" target="_blank" rel="noopener">Atendimento (SAC)</a>
+          <a href="https://www.dardanella.com.br/blog" target="_blank" rel="noopener">Blog</a>
+          <a href="https://www.facebook.com/Dardanella" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+      <div class="footer-last">
+        <span>Proposta independente · Marca e fotos da Dardanella · Capa ilustrativa criada com IA</span>
+        <div><a href="https://play.google.com/store/apps/details?id=br.com.dardanella" target="_blank" rel="noopener">Google Play</a><a href="https://itunes.apple.com/br/app/id1417595496" target="_blank" rel="noopener">App Store</a></div>
+        <a href="https://www.dardanella.com.br/politica-privacidade" target="_blank" rel="noopener">Política de privacidade</a>
+      </div>
+    </div>
+  </footer>
+  <button id="basket" class="btn red" hidden></button>
+  <div role="status" class="sr" id="announce"></div>
+  <dialog id="modal" aria-labelledby="modal-title">
+    <button id="close-modal" class="round" aria-label="Fechar"><svg><use href="#close"/></svg></button>
+    <div id="contents"></div>
+  </dialog>
+</body>
+</html>
